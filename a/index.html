@@ -509,6 +509,14 @@ footer{border-top:1px solid var(--line);padding:70px 0 28px;background:var(--bg)
   .map{min-height:340px}
 }
 
+.hero-bg img{display:none}
+.hero-bg{background:radial-gradient(ellipse at 80% 20%,rgba(207,167,122,.18),transparent 60%),#0c0a09}
+.hero-bg::after{display:none}
+#galeri,#ekip,a[href="#galeri"],a[href="#ekip"],.about .pics{display:none!important}
+li:has(>a[href="#galeri"]),li:has(>a[href="#ekip"]){display:none}
+.about .grid{grid-template-columns:1fr!important}
+.ig-fab{display:none!important}
+
 </style>
 </head>
 <body>
@@ -682,7 +690,6 @@ footer{border-top:1px solid var(--line);padding:70px 0 28px;background:var(--bg)
       <div class="pics">
         <div class="col1">
           <div class="ph a img-rv"><img src="foto-1.jpg" alt=""></div>
-          <div class="glass badge rv"><b>64</b><small>Google<br>yorumu</small></div>
         </div>
         <div class="col2"><div class="ph b img-rv"><img src="foto-2.jpg" alt=""></div></div>
       </div>
@@ -693,9 +700,6 @@ footer{border-top:1px solid var(--line);padding:70px 0 28px;background:var(--bg)
         <p class="body rv d3">Randevunuzu online alın, sırada beklemeyin.</p>
         <div class="sign rv d4">Coy<small>Erkek Kuaförü</small></div>
       </div>
-    </div>
-    <div class="stats rv">
-      <div class="stat"><b data-count="64">0</b><small>Google yorumu</small></div>
     </div>
   </div>
 </section>
